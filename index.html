@@ -6,10 +6,28 @@
   <title>瓶中潮汐 · Bottled Tides</title>
   <link rel="icon" href="data:,">
   <style>body{margin:0;background:#091a27;overflow:hidden}canvas{display:block}</style>
-  <script type="module" crossorigin src="/bottled-tides-web/assets/index-DeAhcrMw.js"></script>
+  <script type="module" crossorigin src="/bottled-tides-web/assets/index-D6Vf0TVs.js"></script>
   <link rel="stylesheet" crossorigin href="/bottled-tides-web/assets/index-DTrny4qx.css">
 </head>
 <body>
+    <style>
+      #splash { position:fixed; inset:0; z-index:2147483647; display:grid; place-items:center; align-content:center;
+        background:radial-gradient(ellipse at 50% 42%, #126273, #092033 78%); color:#fff1cb; font:15px/1.6 system-ui,sans-serif }
+      #splash svg { width:104px; height:104px; margin-bottom:18px; color:#66e2d2; animation:splashMotion 1.5s ease-in-out infinite alternate }
+      #splash strong { font-size:clamp(22px,6vw,32px); letter-spacing:.08em; margin-bottom:8px }
+      #splash a { position:absolute; top:calc(50% + 120px); color:inherit; visibility:hidden; animation:splashRetry 0s 15s forwards }
+      @keyframes splashMotion { to { transform:translateY(-7px) } }
+      @keyframes splashRetry { to { visibility:visible } }
+      @media (prefers-reduced-motion: reduce) { #splash svg { animation:none } }
+    </style>
+    <div id="splash" role="status">
+      <svg viewBox="0 0 100 100" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M49 10L22 54H49ZM55 25V54H76Z M15 61H85L73 74H29Z"/><path d="M12 82Q22 76 32 82T52 82T72 82T92 82"/>
+      </svg>
+      <strong>瓶中漂流</strong>
+      <span>正在扬帆出海…</span>
+      <a href="">加载太久？重新打开</a>
+    </div>
   <canvas aria-label="瓶中潮汐，拖动旋转，滚轮缩放，右键平移"></canvas>
 </body>
 </html>
